@@ -4,8 +4,6 @@ En enkel motivasjonsapp for å hjelpe deg med å "lock in"!
 
 ## 📥 Last ned
 
-**[→ Klikk her for å laste ned](https://github.com/isakfrancoissundbergbakken-dev/Lock-In-Program/releases)**
-
 1. Gå til Releases (lenken over)
 2. Last ned `LockInApp.exe`
 3. Dobbeltklikk for å åpne
